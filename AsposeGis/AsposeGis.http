@@ -1,0 +1,6 @@
+@AsposeGis_HostAddress = http://localhost:5228
+
+GET {{AsposeGis_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
